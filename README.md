@@ -1,5 +1,7 @@
 # cylytics
 
+> 🤖 This project was vibe coded with [Claude Code](https://claude.com/claude-code).
+
 A local cycling performance dashboard that syncs your rides from Garmin Connect and
 computes the metrics that matter: **estimated FTP** (Critical Power model + 20-min rule),
 **threshold heart rate**, **most efficient pedaling cadence**, power duration curves,
